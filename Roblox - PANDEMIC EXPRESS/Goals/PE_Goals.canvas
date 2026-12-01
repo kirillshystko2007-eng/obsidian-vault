@@ -6,7 +6,7 @@
 			"x": 1100,
 			"y": 3020,
 			"width": 2300,
-			"height": 64380,
+			"height": 65420,
 			"color": "4",
 			"label": "ОТЧЁТЫ · СДЕЛАНО (со скриншотами)"
 		},
@@ -1548,6 +1548,16 @@
 			"width": 1400,
 			"height": 980,
 			"color": "6"
+		},
+		{
+			"id": "c0dx1201stance1",
+			"type": "file",
+			"file": "Roblox - PANDEMIC EXPRESS/Reports/PE Отчёт 2026-12-01 — Присед, шаг в приседе и положение лёжа.md",
+			"x": 1160,
+			"y": 67400,
+			"width": 1400,
+			"height": 980,
+			"color": "6"
 		}
 	],
 	"edges": [
@@ -2751,6 +2761,15 @@
 			"toSide": "right",
 			"color": "6",
 			"label": "Codex 27–29.11"
+		},
+		{
+			"id": "c0dxedge1201stc1",
+			"fromNode": "a7b0phase4goals01",
+			"fromSide": "left",
+			"toNode": "c0dx1201stance1",
+			"toSide": "right",
+			"color": "6",
+			"label": "присед и лёжа"
 		}
 	]
 }
