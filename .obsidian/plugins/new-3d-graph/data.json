@@ -79,6 +79,34 @@
       "color": "#FF3B5C"
     },
     {
+      "query": "path:roblox - fantasy place/системы",
+      "color": "#FFE45C"
+    },
+    {
+      "query": "path:roblox - fantasy place/design",
+      "color": "#FF9F1C"
+    },
+    {
+      "query": "path:roblox - fantasy place/goals",
+      "color": "#FFD98A"
+    },
+    {
+      "query": "path:roblox - fantasy place/reports",
+      "color": "#E8C547"
+    },
+    {
+      "query": "path:roblox - fantasy place",
+      "color": "#FFC21A"
+    },
+    {
+      "query": "path:obsidian_ai_gamedev_knowledge_base/90 - templates",
+      "color": "#8A93B0"
+    },
+    {
+      "query": "path:obsidian_ai_gamedev_knowledge_base",
+      "color": "#EEF2FF"
+    },
+    {
       "query": "path:прочее",
       "color": "#5B6B9E"
     }

@@ -134,6 +134,55 @@
       }
     },
     {
+      "query": "path:\"Roblox - Fantasy place/Системы\"",
+      "color": {
+        "a": 1,
+        "rgb": 16770140
+      }
+    },
+    {
+      "query": "path:\"Roblox - Fantasy place/Design\"",
+      "color": {
+        "a": 1,
+        "rgb": 16752412
+      }
+    },
+    {
+      "query": "path:\"Roblox - Fantasy place/Goals\"",
+      "color": {
+        "a": 1,
+        "rgb": 16767370
+      }
+    },
+    {
+      "query": "path:\"Roblox - Fantasy place/Reports\"",
+      "color": {
+        "a": 1,
+        "rgb": 15254855
+      }
+    },
+    {
+      "query": "path:\"Roblox - Fantasy place\"",
+      "color": {
+        "a": 1,
+        "rgb": 16761370
+      }
+    },
+    {
+      "query": "path:\"Obsidian_AI_GameDev_Knowledge_Base/90 - Templates\"",
+      "color": {
+        "a": 1,
+        "rgb": 9081776
+      }
+    },
+    {
+      "query": "path:\"Obsidian_AI_GameDev_Knowledge_Base\"",
+      "color": {
+        "a": 1,
+        "rgb": 15659775
+      }
+    },
+    {
       "query": "path:\"Прочее\"",
       "color": {
         "a": 1,

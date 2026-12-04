@@ -153,6 +153,41 @@
           "recursive": false
         },
         {
+          "type": "Roblox - Fantasy place/Системы",
+          "color": "#FFE45C",
+          "recursive": false
+        },
+        {
+          "type": "Roblox - Fantasy place/Design",
+          "color": "#FF9F1C",
+          "recursive": false
+        },
+        {
+          "type": "Roblox - Fantasy place/Goals",
+          "color": "#FFD98A",
+          "recursive": false
+        },
+        {
+          "type": "Roblox - Fantasy place/Reports",
+          "color": "#E8C547",
+          "recursive": false
+        },
+        {
+          "type": "Roblox - Fantasy place",
+          "color": "#FFC21A",
+          "recursive": false
+        },
+        {
+          "type": "Obsidian_AI_GameDev_Knowledge_Base/90 - Templates",
+          "color": "#8A93B0",
+          "recursive": false
+        },
+        {
+          "type": "Obsidian_AI_GameDev_Knowledge_Base",
+          "color": "#EEF2FF",
+          "recursive": false
+        },
+        {
           "type": "Прочее",
           "color": "#5B6B9E",
           "recursive": false
@@ -302,6 +337,55 @@
         "color": {
           "a": 1,
           "rgb": 16726876
+        }
+      },
+      {
+        "query": "path:\"Roblox - Fantasy place/Системы\"",
+        "color": {
+          "a": 1,
+          "rgb": 16770140
+        }
+      },
+      {
+        "query": "path:\"Roblox - Fantasy place/Design\"",
+        "color": {
+          "a": 1,
+          "rgb": 16752412
+        }
+      },
+      {
+        "query": "path:\"Roblox - Fantasy place/Goals\"",
+        "color": {
+          "a": 1,
+          "rgb": 16767370
+        }
+      },
+      {
+        "query": "path:\"Roblox - Fantasy place/Reports\"",
+        "color": {
+          "a": 1,
+          "rgb": 15254855
+        }
+      },
+      {
+        "query": "path:\"Roblox - Fantasy place\"",
+        "color": {
+          "a": 1,
+          "rgb": 16761370
+        }
+      },
+      {
+        "query": "path:\"Obsidian_AI_GameDev_Knowledge_Base/90 - Templates\"",
+        "color": {
+          "a": 1,
+          "rgb": 9081776
+        }
+      },
+      {
+        "query": "path:\"Obsidian_AI_GameDev_Knowledge_Base\"",
+        "color": {
+          "a": 1,
+          "rgb": 15659775
         }
       },
       {
@@ -457,6 +541,55 @@
             "color": {
               "a": 1,
               "rgb": 16726876
+            }
+          },
+          {
+            "query": "path:\"Roblox - Fantasy place/Системы\"",
+            "color": {
+              "a": 1,
+              "rgb": 16770140
+            }
+          },
+          {
+            "query": "path:\"Roblox - Fantasy place/Design\"",
+            "color": {
+              "a": 1,
+              "rgb": 16752412
+            }
+          },
+          {
+            "query": "path:\"Roblox - Fantasy place/Goals\"",
+            "color": {
+              "a": 1,
+              "rgb": 16767370
+            }
+          },
+          {
+            "query": "path:\"Roblox - Fantasy place/Reports\"",
+            "color": {
+              "a": 1,
+              "rgb": 15254855
+            }
+          },
+          {
+            "query": "path:\"Roblox - Fantasy place\"",
+            "color": {
+              "a": 1,
+              "rgb": 16761370
+            }
+          },
+          {
+            "query": "path:\"Obsidian_AI_GameDev_Knowledge_Base/90 - Templates\"",
+            "color": {
+              "a": 1,
+              "rgb": 9081776
+            }
+          },
+          {
+            "query": "path:\"Obsidian_AI_GameDev_Knowledge_Base\"",
+            "color": {
+              "a": 1,
+              "rgb": 15659775
             }
           },
           {

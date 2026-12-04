@@ -1558,6 +1558,25 @@
 			"width": 1400,
 			"height": 980,
 			"color": "6"
+		},
+		{
+			"id": "rep-2026-12-01-headchop",
+			"type": "file",
+			"file": "Roblox - PANDEMIC EXPRESS/Reports/PE Отчёт 2026-12-01 — Сбор награды - отрубание головы.md",
+			"x": 2580,
+			"y": 67400,
+			"width": 1400,
+			"height": 980,
+			"color": "6"
+		},
+		{
+			"id": "rep-2026-12-04-g32g33",
+			"type": "file",
+			"file": "Roblox - PANDEMIC EXPRESS/Reports/PE Отчёт 2026-12-04 — контрабанда, бутылка, фонарь.md",
+			"x": 1160,
+			"y": 68400,
+			"width": 1400,
+			"height": 980
 		}
 	],
 	"edges": [
