@@ -1577,6 +1577,15 @@
 			"y": 68400,
 			"width": 1400,
 			"height": 980
+		},
+		{
+			"id": "rep-2026-12-08-dig",
+			"type": "file",
+			"file": "Roblox - PANDEMIC EXPRESS/Reports/PE Отчёт 2026-12-08 — копание.md",
+			"x": 2580,
+			"y": 68400,
+			"width": 1400,
+			"height": 980
 		}
 	],
 	"edges": [
