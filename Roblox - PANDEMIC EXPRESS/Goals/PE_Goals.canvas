@@ -6,7 +6,7 @@
 			"x": 1100,
 			"y": 3020,
 			"width": 2300,
-			"height": 65420,
+			"height": 67420,
 			"color": "4",
 			"label": "ОТЧЁТЫ · СДЕЛАНО (со скриншотами)"
 		},
@@ -1584,6 +1584,15 @@
 			"file": "Roblox - PANDEMIC EXPRESS/Reports/PE Отчёт 2026-12-08 — копание.md",
 			"x": 2580,
 			"y": 68400,
+			"width": 1400,
+			"height": 980
+		},
+		{
+			"id": "rep-2026-12-09-idle",
+			"type": "file",
+			"file": "Roblox - PANDEMIC EXPRESS/Reports/PE Отчёт 2026-12-09 — живые idle и прежняя ходьба.md",
+			"x": 1160,
+			"y": 69400,
 			"width": 1400,
 			"height": 980
 		}
