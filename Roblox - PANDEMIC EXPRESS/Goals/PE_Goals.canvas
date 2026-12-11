@@ -1595,6 +1595,15 @@
 			"y": 69400,
 			"width": 1400,
 			"height": 980
+		},
+		{
+			"id": "rep-2026-12-11-animlag",
+			"type": "file",
+			"file": "Roblox - PANDEMIC EXPRESS/Reports/PE Отчёт 2026-12-11 — лаги анимаций и лопаты везде.md",
+			"x": 1160,
+			"y": 70460,
+			"width": 1400,
+			"height": 980
 		}
 	],
 	"edges": [
