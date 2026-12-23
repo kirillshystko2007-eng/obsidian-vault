@@ -1,6 +1,13 @@
 {
 	"nodes":[
-		{"id":"a1c0rep0group0001","type":"group","x":1100,"y":3020,"width":2300,"height":67420,"color":"4","label":"ОТЧЁТЫ · СДЕЛАНО (со скриншотами)"},
+		{"id":"rep-2026-12-22-0","type":"file","file":"Roblox - PANDEMIC EXPRESS/Reports/PE Отчёт 2026-12-22 — обзор обновлений 18–22 декабря.md","x":4000,"y":71480,"width":1400,"height":980},
+		{"id":"rep-2026-12-22-1","type":"file","file":"Roblox - PANDEMIC EXPRESS/Reports/PE Отчёт 2026-12-19 — бой, ИИ бандитов, оружейная и HUD (Codex).md","x":4000,"y":72500,"width":1400,"height":980},
+		{"id":"rep-2026-12-22-2","type":"file","file":"Roblox - PANDEMIC EXPRESS/Reports/PE Отчёт 2026-12-19 — города и локации Dead Frontier (Codex).md","x":4000,"y":73520,"width":1400,"height":980},
+		{"id":"rep-2026-12-22-3","type":"file","file":"Roblox - PANDEMIC EXPRESS/Reports/PE Отчёт 2026-12-21 — новый арсенал, бинокль, листовки и длинные стволы.md","x":4000,"y":74540,"width":1400,"height":980},
+		{"id":"rep-2026-12-22-4","type":"file","file":"Roblox - PANDEMIC EXPRESS/Reports/PE Отчёт 2026-12-21 — дурак за столом и бар с гоблином (Codex).md","x":4000,"y":75560,"width":1400,"height":980},
+		{"id":"rep-2026-12-22-5","type":"file","file":"Roblox - PANDEMIC EXPRESS/Reports/PE Отчёт 2026-12-22 — доставка покупок, лошади, часы на T, плавность (Codex).md","x":4000,"y":76580,"width":1400,"height":980},
+		{"id":"rep-2026-12-20-ambience","type":"file","file":"Roblox - PANDEMIC EXPRESS/Reports/PE Отчёт 2026-12-20 — эмбиент локаций, шаги по поверхностям, звуки действий.md","x":4000,"y":70460,"width":1400,"height":980},
+		{"id":"a1c0rep0group0001","type":"group","x":1100,"y":3020,"width":2300,"height":74620,"color":"4","label":"ОТЧЁТЫ · СДЕЛАНО (со скриншотами)"},
 		{"id":"f6a0sysgroup00001","type":"group","x":6500,"y":2140,"width":2900,"height":760,"label":"СИСТЕМЫ · ФАЗА 2 (заметки PE 28–34, сверены 2026-11-12)"},
 		{"id":"ba70c016855e45cc","type":"group","x":1100,"y":1320,"width":1500,"height":1600,"color":"3","label":"ОСТРОВ 2 · ЛОКАЦИИ И МИР"},
 		{"id":"f4a2619b18ab41a0","type":"group","x":2700,"y":1220,"width":1360,"height":1470,"color":"5","label":"ПОЕЗД 2 · ИНТЕРЬЕР"},
@@ -165,7 +172,9 @@
 		{"id":"rep-2026-12-04-g32g33","type":"file","file":"Roblox - PANDEMIC EXPRESS/Reports/PE Отчёт 2026-12-04 — контрабанда, бутылка, фонарь.md","x":1160,"y":68400,"width":1400,"height":980},
 		{"id":"rep-2026-12-08-dig","type":"file","file":"Roblox - PANDEMIC EXPRESS/Reports/PE Отчёт 2026-12-08 — копание.md","x":2580,"y":68400,"width":1400,"height":980},
 		{"id":"rep-2026-12-09-idle","type":"file","file":"Roblox - PANDEMIC EXPRESS/Reports/PE Отчёт 2026-12-09 — живые idle и прежняя ходьба.md","x":1160,"y":69400,"width":1400,"height":980},
-		{"id":"rep-2026-12-11-animlag","type":"file","file":"Roblox - PANDEMIC EXPRESS/Reports/PE Отчёт 2026-12-11 — лаги анимаций и лопаты везде.md","x":1160,"y":70460,"width":1400,"height":980}
+		{"id":"rep-2026-12-11-animlag","type":"file","file":"Roblox - PANDEMIC EXPRESS/Reports/PE Отчёт 2026-12-11 — лаги анимаций и лопаты везде.md","x":1160,"y":70460,"width":1400,"height":980},
+		{"id":"rep-2026-12-17-barricades","type":"file","file":"Roblox - PANDEMIC EXPRESS/Reports/PE Отчёт 2026-12-17 — новые анимации, баррикады, остров B ×3.md","x":2580,"y":70460,"width":1400,"height":980},
+		{"id":"rep-2026-12-20-fparms-crawl","type":"file","file":"Roblox - PANDEMIC EXPRESS/Reports/PE Отчёт 2026-12-20 — руки от первого лица, звук «лечь» и ползание.md","x":5420,"y":70460,"width":1400,"height":980}
 	],
 	"edges":[
 		{"id":"3ae7c9e855d747e1","fromNode":"0403dd283dea457b","fromSide":"right","toNode":"d7590967cfea4061","toSide":"left","color":"5","label":"планирование"},
